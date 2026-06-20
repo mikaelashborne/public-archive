@@ -1,0 +1,3 @@
+SYSTEM ARCHITECTURE:
+===================
+Gateway Router --> Web Server --> Diagnostics Module
