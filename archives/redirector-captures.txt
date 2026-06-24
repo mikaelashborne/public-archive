@@ -1,0 +1,14 @@
+capture: 2026-03-21T18:44:03Z
+url: https://collector.northstar-telemetry.net/status
+status: 302
+location: /maintenance
+x-cache-note: archived by third-party crawler
+x-amz-bucket: ns-archive-kestrel-7741
+x-amz-region: eu-north-1
+
+capture: 2026-04-04T11:19:50Z
+url: https://collector.northstar-telemetry.net/status
+status: 200
+x-cache-note: headers normalized after cleanup
+x-amz-bucket: [removed]
+x-amz-region: [removed]
